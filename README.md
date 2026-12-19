@@ -45,3 +45,10 @@ curl -s -X POST https://boutiqo.co/api/mcp \
 - **100% Europe-only:** 60 European cities and 300 official municipal quarters.
 - **100% chain-free:** Zero Hilton, Marriott, Accor, IHG, Hyatt, Radisson, Best Western, hostels, or apartments.
 - **No pre-filled dates:** Travelers and AI agents can browse freely or pass exact dates for live room-tier rates.
+
+## Official Registry & Guides
+
+- **Official Model Context Protocol Registry:** [`co.boutiqo/europe-boutique-hotels` v1.0.0](https://registry.modelcontextprotocol.io/v0/servers?search=boutiqo) (DNS-verified `boutiqo.co`, status: `active`)
+- **Automated Client Setup (`llms-install.md`):** [llms-install.md](https://github.com/founden-bot/boutiqo-europe-boutique-hotels-mcp/blob/main/llms-install.md)
+- **Integration Walkthrough (DEV Community):** [Connect Claude, Cursor, or Any AI Travel Agent to 2,897 Chain-Free European Boutique Hotels Over Remote MCP](https://dev.to/boutiqo/connect-claude-cursor-or-any-ai-travel-agent-to-2897-chain-free-european-boutique-hotels-over-4120)
+- **Open 2027 CSV/JSON Dataset:** [european-boutique-winter-atlas-2027](https://github.com/founden-bot/european-boutique-winter-atlas-2027)
