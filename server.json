@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "name": "co.boutiqo/europe-boutique-hotels",
+  "description": "Free read-only remote MCP server for 2,897 chain-free independent boutique hotels across 60 European cities, 2026-2027 winter/NYE rates, and live room availability.",
+  "version": "1.0.0",
+  "websiteUrl": "https://boutiqo.co/winter",
+  "repository": {
+    "url": "https://github.com/founden-bot/boutiqo-europe-boutique-hotels-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://boutiqo.co/api/mcp"
+    }
+  ]
+}
