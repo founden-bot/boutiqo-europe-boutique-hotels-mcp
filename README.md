@@ -1,0 +1,47 @@
+# Boutiqo European Boutique Hotels MCP Server
+
+Free, read-only remote **Model Context Protocol (MCP)** server (Streamable HTTP, JSON-RPC 2.0, zero authentication required) for searching **2,897 audited chain-free independent boutique hotels across 60 European cities** (zero corporate chains, zero hostels, zero holiday rentals).
+
+- **Remote MCP Endpoint:** `https://boutiqo.co/api/mcp`
+- **MCP Discovery Manifest:** `https://boutiqo.co/.well-known/mcp.json`
+- **A2A Agent Card:** `https://boutiqo.co/.well-known/agent-card.json`
+- **Live Interactive Winter & New Year Index (28 cities / 60 stays):** https://boutiqo.co/winter
+- **2027 60-City European Boutique Cost Index:** https://boutiqo.co/blog/how-much-do-boutique-hotels-cost-in-europe-2027-60-city-rate-index
+- **Open CSV/JSON Dataset:** https://github.com/founden-bot/european-boutique-winter-atlas-2027
+
+## Quick Connect (Claude, Cursor, ChatGPT, MCP Clients)
+
+Add Boutiqo's remote Streamable HTTP MCP server with no API key required:
+
+```json
+{
+  "mcpServers": {
+    "boutiqo": {
+      "url": "https://boutiqo.co/api/mcp"
+    }
+  }
+}
+```
+
+## Available MCP Tools
+
+| Tool | Parameters | Returns |
+| --- | --- | --- |
+| `search_european_boutique_hotels` | `city?`, `max_rate_eur?`, `quiet_only?`, `max_keys?`, `limit?` | Audited chain-free European boutique hotels with nightly EUR estimates, guest scores, room counts, quiet-quarter acoustics, and direct `https://boutiqo.co/stays/{slug}` booking URLs. |
+| `get_winter_new_year_boutique_index` | `cluster?` (`all`, `festive-nye`, `alpine-ski-rail`, `january-value`, `nordic-sauna`, `winter-sun`), `max_rate_eur?` | 28-city 2026-2027 European winter, Christmas, New Year's Eve, Alpine ski-rail, and winter-sun rate comparison with 3-night budgets and top stays. |
+| `get_hotel_live_rates` | `slug` (required), `checkin?` (`YYYY-MM-DD`), `checkout?` (`YYYY-MM-DD`), `adults?` | Hotel dossier, editorial verdict, live LiteAPI v3.0 room-tier rates (when dates are supplied), and direct booking comparison URL. |
+| `compare_european_cities` | `city_a`, `city_b` | Side-by-side comparison of any 2 of 60 European cities: stay counts, nightly EUR averages, quietest quarters, airport transfer times, and best months. |
+
+## Example JSON-RPC Call
+
+```bash
+curl -s -X POST https://boutiqo.co/api/mcp \
+  -H "Content-Type: application/json" \
+  -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"search_european_boutique_hotels","arguments":{"city":"vienna","quiet_only":true,"limit":5}}}'
+```
+
+## Scope & Data Standards
+
+- **100% Europe-only:** 60 European cities and 300 official municipal quarters.
+- **100% chain-free:** Zero Hilton, Marriott, Accor, IHG, Hyatt, Radisson, Best Western, hostels, or apartments.
+- **No pre-filled dates:** Travelers and AI agents can browse freely or pass exact dates for live room-tier rates.
