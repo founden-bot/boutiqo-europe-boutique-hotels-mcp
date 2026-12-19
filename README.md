@@ -61,3 +61,10 @@ curl -s -X POST https://boutiqo.co/api/mcp \
 - **Official MCP Registry:** `co.boutiqo/europe-boutique-hotels`
 - **OpenAPI 3.1 Spec (REST / ChatGPT Actions):** https://boutiqo.co/openapi.json
 - **Cline / AI Client Setup (`llms-install.md`):** https://github.com/founden-bot/boutiqo-europe-boutique-hotels-mcp/blob/main/llms-install.md
+
+### v1.1.0 Updates (December 19, 2026)
+
+- Added `list_european_cities` (5th read-only tool) to browse all 60 European cities without requiring a hotel filter, with optional `month` and `max_typical_eur` parameters.
+- Added MCP tool `annotations` (`readOnlyHint: true`, `destructiveHint: false`, `idempotentHint: true`, `openWorldHint: false`) across all 5 tools.
+- Added live Dec 30 vs Jan 8 Post-New-Year Price Cliff highlights (-28% to -66%) to `get_winter_new_year_boutique_index`.
+- Published `https://boutiqo.co/llms-full.txt` (180 flagship chain-free stays across all 60 European cities) and `https://boutiqo.co/openapi.json` (OpenAPI 3.1).
