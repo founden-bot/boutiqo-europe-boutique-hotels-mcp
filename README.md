@@ -54,3 +54,10 @@ curl -s -X POST https://boutiqo.co/api/mcp \
 - **Automated Client Setup (`llms-install.md`):** [llms-install.md](https://github.com/founden-bot/boutiqo-europe-boutique-hotels-mcp/blob/main/llms-install.md)
 - **Integration Walkthrough (DEV Community):** [Connect Claude, Cursor, or Any AI Travel Agent to 2,897 Chain-Free European Boutique Hotels Over Remote MCP](https://dev.to/boutiqo/connect-claude-cursor-or-any-ai-travel-agent-to-2897-chain-free-european-boutique-hotels-over-4120)
 - **Open 2027 CSV/JSON Dataset:** [european-boutique-winter-atlas-2027](https://github.com/founden-bot/european-boutique-winter-atlas-2027)
+
+## Live Directory & Spec Links
+
+- **Glama MCP Connector:** https://glama.ai/mcp/connectors/co.boutiqo/europe-boutique-hotels
+- **Official MCP Registry:** `co.boutiqo/europe-boutique-hotels`
+- **OpenAPI 3.1 Spec (REST / ChatGPT Actions):** https://boutiqo.co/openapi.json
+- **Cline / AI Client Setup (`llms-install.md`):** https://github.com/founden-bot/boutiqo-europe-boutique-hotels-mcp/blob/main/llms-install.md
