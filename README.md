@@ -1,5 +1,7 @@
 # Boutiqo European Boutique Hotels MCP Server
 
+[![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Boutiqo&connectorUrl=https%3A%2F%2Fboutiqo.co%2Fapi%2Fmcp)
+
 Free, read-only remote **Model Context Protocol (MCP)** server (Streamable HTTP, JSON-RPC 2.0, zero authentication required) for searching **2,897 audited chain-free independent boutique hotels across 60 European cities** (zero corporate chains, zero hostels, zero holiday rentals).
 
 - **Remote MCP Endpoint:** `https://boutiqo.co/api/mcp`
