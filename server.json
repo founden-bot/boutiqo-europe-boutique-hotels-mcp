@@ -1,14 +1,14 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "co.boutiqo/europe-boutique-hotels",
+  "description": "Find boutique hotels in 60 European cities by quiet quarter or near a place, and compare cities.",
   "title": "Boutiqo European Boutique Hotels",
-  "description": "Search 2,897 chain-free boutique hotels across 60 European cities, winter rates & live availability.",
-  "version": "1.0.0",
-  "websiteUrl": "https://boutiqo.co/winter",
   "repository": {
     "url": "https://github.com/founden-bot/boutiqo-europe-boutique-hotels-mcp",
     "source": "github"
   },
+  "version": "1.1.2",
+  "websiteUrl": "https://boutiqo.co/ai-assistants",
   "remotes": [
     {
       "type": "streamable-http",
