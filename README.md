@@ -19,7 +19,7 @@ A read-only Model Context Protocol server for finding European boutique hotels a
 - **Dog-Friendly Small Hotels (7 Cities, 595 Hotels Audited, EN/DE/FR/NL):** https://boutiqo.co/dog-friendly-hotels ([CSV](./datasets/dog-friendly-cities.csv))
 - **One Room for a Family of 5 or 6 (19 Cities Audited, EN/DE/FR/NL):** https://boutiqo.co/family-rooms ([CSV](./datasets/family-of-five-cities.csv))
 - **Small Hotels One Party Can Book Whole (89 Hotels, 39 Cities, EN/DE/FR/NL):** https://boutiqo.co/exclusive-use-hotels
-- **Small Hotels Where a Team Can Sleep and Work (767 Hotels, 60 Cities, EN/DE/FR/NL):** https://boutiqo.co/team-offsite-hotels ([CSV](https://github.com/founden-bot/small-hotels-with-a-meeting-room-europe))
+- **Small Hotels Where a Team Can Sleep and Work (764 Hotels, 60 Cities, EN/DE/FR/NL):** https://boutiqo.co/team-offsite-hotels ([CSV](https://github.com/founden-bot/small-hotels-with-a-meeting-room-europe))
 - **Open Whole-Hotel Dataset (Rooms, Beds, Published Prices, Own Words, CSV):** https://github.com/founden-bot/small-hotels-you-can-book-whole-europe
 - **Open CSV/JSON Dataset:** https://github.com/founden-bot/european-boutique-winter-atlas-2027
 
