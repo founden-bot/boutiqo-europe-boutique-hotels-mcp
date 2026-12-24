@@ -14,6 +14,8 @@ A read-only Model Context Protocol server for finding European boutique hotels a
 - [European winter hotel guide](https://boutiqo.co/winter)
 - [Check New Year dates](https://boutiqo.co/winter/new-years-eve)
 - **How to find a boutique hotel's real price:** https://boutiqo.co/blog/how-much-do-boutique-hotels-cost-in-europe-2027-60-city-rate-index
+- **Wheelchair & No-Stairs Small Hotels (60 Cities, in Hotels' Own Words):** https://boutiqo.co/wheelchair-accessible-hotels
+- **Open Wheelchair Access Dataset (2,380 Hotels, CSV/JSON):** https://github.com/founden-bot/wheelchair-accessible-small-hotels-europe
 - **Open CSV/JSON Dataset:** https://github.com/founden-bot/european-boutique-winter-atlas-2027
 
 ## Quick Connect (Claude, ChatGPT, Cursor, Cline, Windsurf)
@@ -37,7 +39,7 @@ All five tools carry explicit MCP behavior hints (`readOnlyHint: true`, `destruc
 | Tool | Annotations | Parameters | Returns |
 | --- | --- | --- | --- |
 | `list_european_cities` | `readOnlyHint: true`, `openWorldHint: false` | `month?` | Browse all 60 European boutique hotel cities with stay counts, quietest municipal quarter, airport transfer times, and clickable `https://boutiqo.co/cities/*` URLs. |
-| `search_european_boutique_hotels` | `readOnlyHint: true`, `openWorldHint: false` | `city?`, `near?`, `max_rate_eur?`, `quiet_only?`, `max_keys?`, `limit?` | Find European boutique hotels by city, by quiet evening quarters, or near a venue, sight or station. Room counts are on record for only a few hotels, so `max_keys` finds only those. With a budget, the answer adds a page that opens a booking site's rooms up to that price. With direct `https://boutiqo.co/stays/{slug}` links. |
+| `search_european_boutique_hotels` | `readOnlyHint: true`, `openWorldHint: false` | `city?`, `near?`, `access?` (`wheelchair` or `no_stairs`), `max_rate_eur?`, `quiet_only?`, `max_keys?`, `limit?` | Find European boutique hotels by city, by wheelchair or step-free access read strictly from each hotel's own website (verbatim quotes, stated entrance/lift/doors/bathroom points, and what to ask before paying), by quiet evening quarters, or near a venue, sight or station. Room counts are on record for only a few hotels, so `max_keys` finds only those. With a budget, the answer adds a page that opens a booking site's rooms up to that price. With direct `https://boutiqo.co/stays/{slug}` links. |
 | `get_winter_new_year_boutique_index` | `readOnlyHint: true`, `openWorldHint: false` | `cluster?` (`all`, `festive-nye`, `alpine-ski-rail`, `january-value`, `nordic-sauna`, `winter-sun`) | European winter and New Year hotel picks across 30 cities, without prices. |
 | `get_hotel_live_rates` | `readOnlyHint: true`, `openWorldHint: true` | `slug` (required), `checkin?`, `checkout?`, `adults?` | Hotel details and a booking link for the selected dates and guests. Only production quotes qualify as availability. An empty result means no quote could be confirmed. |
 | `compare_european_cities` | `readOnlyHint: true`, `openWorldHint: false` | `city_a` (required), `city_b` (required) | Side-by-side comparison of two European cities: hotel counts, quietest quarter, primary airport transfer times, and best travel months. |
