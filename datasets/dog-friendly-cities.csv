@@ -1,0 +1,8 @@
+city_slug,checked_date,hotels_audited,takes_dogs,says_no,does_not_say,small_dogs_only,catalogue_said_no,catalogue_contradicted,page_url
+vienna,2026-12-23,88,45,8,35,0,5,39,https://boutiqo.co/cities/vienna/where-to-stay/with-a-dog
+paris,2026-12-23,101,41,17,43,20,9,24,https://boutiqo.co/cities/paris/where-to-stay/with-a-dog
+berlin,2026-12-23,50,18,5,27,1,3,12,https://boutiqo.co/cities/berlin/where-to-stay/with-a-dog
+london,2026-12-23,90,31,20,39,4,8,9,https://boutiqo.co/cities/london/where-to-stay/with-a-dog
+milan,2026-12-23,90,18,4,68,8,5,13,https://boutiqo.co/cities/milan/where-to-stay/with-a-dog
+amsterdam,2026-12-23,87,9,28,50,1,6,2,https://boutiqo.co/cities/amsterdam/where-to-stay/with-a-dog
+lisbon,2026-12-23,89,4,24,61,0,1,3,https://boutiqo.co/cities/lisbon/where-to-stay/with-a-dog
