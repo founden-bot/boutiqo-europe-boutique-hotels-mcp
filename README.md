@@ -4,7 +4,25 @@
 [![Glama Verified MCP](https://img.shields.io/badge/Glama-Verified_Connector-111111)](https://glama.ai/mcp/connectors/co.boutiqo/europe-boutique-hotels)
 [![Official MCP Registry](https://img.shields.io/badge/MCP_Registry-co.boutiqo%2Feurope--boutique--hotels-111111)](https://registry.modelcontextprotocol.io/v0/servers?search=boutiqo)
 
-A read-only Model Context Protocol server for finding European boutique hotels and comparing stays across 60 cities. It uses Streamable HTTP and JSON-RPC 2.0. No account is needed.
+A read-only Model Context Protocol server that finds small and boutique hotels in 60 European cities by what each hotel says on its own website. It uses Streamable HTTP and JSON-RPC 2.0. No account is needed.
+
+Ask for one thing or several together with `must_have`, and every hotel comes back with its own words:
+
+| Ask for | `must_have` |
+| --- | --- |
+| A dog, with the fee | `dogs` |
+| One room for five, or connecting rooms | `room_for_five`, `connecting_rooms` |
+| A wheelchair, or no stairs | `wheelchair`, `no_stairs` |
+| A hot tub, sauna or pool of the room's own | `hot_tub_in_room`, `sauna_in_room`, `pool_in_room` |
+| A pool, indoors or on the roof | `pool`, `indoor_pool`, `rooftop_pool` |
+| Parking, or parking that is free | `parking`, `free_parking` |
+| A view from the room | `room_with_view`, with `view_of` ("Grand Canal", "sea") |
+| Adults only | `adults_only` |
+| The whole house, or a meeting room | `whole_hotel`, `meeting_room` with `people` |
+
+`cities` takes several cities at once, so one search covers a country or a region. Where no hotel says all of it, the answer holds the hotels that say the most and what to ask them. A city whose hotels have not been read for something yet is named as such.
+
+In clients that show [MCP Apps](https://modelcontextprotocol.io/extensions/apps/overview), the hotels appear as a list with a button to each hotel's page.
 
 - **Remote MCP Endpoint:** `https://boutiqo.co/api/mcp`
 - **AI Assistants & Docs:** https://boutiqo.co/ai-assistants
@@ -14,13 +32,8 @@ A read-only Model Context Protocol server for finding European boutique hotels a
 - [European winter hotel guide](https://boutiqo.co/winter)
 - [Check New Year dates](https://boutiqo.co/winter/new-years-eve)
 - **How to find a boutique hotel's real price:** https://boutiqo.co/blog/how-much-do-boutique-hotels-cost-in-europe-2027-60-city-rate-index
-- **Wheelchair & No-Stairs Small Hotels (60 Cities, in Hotels' Own Words):** https://boutiqo.co/wheelchair-accessible-hotels
-- **Open Wheelchair Access Dataset (2,380 Hotels, CSV/JSON):** https://github.com/founden-bot/wheelchair-accessible-small-hotels-europe
-- **Dog-Friendly Small Hotels (7 Cities, 595 Hotels Audited, EN/DE/FR/NL):** https://boutiqo.co/dog-friendly-hotels ([CSV](./datasets/dog-friendly-cities.csv))
-- **One Room for a Family of 5 or 6 (19 Cities Audited, EN/DE/FR/NL):** https://boutiqo.co/family-rooms ([CSV](./datasets/family-of-five-cities.csv))
-- **Small Hotels One Party Can Book Whole (89 Hotels, 39 Cities, EN/DE/FR/NL):** https://boutiqo.co/exclusive-use-hotels
-- **Small Hotels Where a Team Can Sleep and Work (816 Hotels, 60 Cities, EN/DE/FR/NL):** https://boutiqo.co/team-offsite-hotels ([CSV](https://github.com/founden-bot/small-hotels-with-a-meeting-room-europe))
-- **Open Whole-Hotel Dataset (Rooms, Beds, Published Prices, Own Words, CSV):** https://github.com/founden-bot/small-hotels-you-can-book-whole-europe
+- **The same lists as web pages, in English, German, French and Dutch:** [dogs](https://boutiqo.co/dog-friendly-hotels), [a room for five](https://boutiqo.co/family-rooms), [connecting rooms](https://boutiqo.co/hotels-with-connecting-rooms), [wheelchair or no stairs](https://boutiqo.co/wheelchair-accessible-hotels), [hot tub in the room](https://boutiqo.co/hotels-with-hot-tub-in-room), [pool](https://boutiqo.co/hotels-with-pool), [parking](https://boutiqo.co/hotels-with-parking), [a view from the room](https://boutiqo.co/hotel-rooms-with-a-view), [adults only](https://boutiqo.co/adults-only-hotels), [the whole house](https://boutiqo.co/exclusive-use-hotels), [a meeting room](https://boutiqo.co/team-offsite-hotels)
+- **Open data (CSV):** [wheelchair access, 2,380 hotels](https://github.com/founden-bot/wheelchair-accessible-small-hotels-europe), [hotels to book whole](https://github.com/founden-bot/small-hotels-you-can-book-whole-europe), [hotels with a meeting room](https://github.com/founden-bot/small-hotels-with-a-meeting-room-europe), [dogs by city](./datasets/dog-friendly-cities.csv), [rooms for five by city](./datasets/family-of-five-cities.csv)
 - **Open CSV/JSON Dataset:** https://github.com/founden-bot/european-boutique-winter-atlas-2027
 
 ## Quick Connect (Claude, ChatGPT, Cursor, Cline, Windsurf)
@@ -44,9 +57,9 @@ All five tools carry explicit MCP behavior hints (`readOnlyHint: true`, `destruc
 | Tool | Annotations | Parameters | Returns |
 | --- | --- | --- | --- |
 | `list_european_cities` | `readOnlyHint: true`, `openWorldHint: false` | `month?` | Browse all 60 European boutique hotel cities with stay counts, quietest municipal quarter, airport transfer times, and clickable `https://boutiqo.co/cities/*` URLs. |
-| `search_european_boutique_hotels` | `readOnlyHint: true`, `openWorldHint: false` | `city?`, `near?`, `access?` (`wheelchair` or `no_stairs`), `with_dog?`, `family_of_five?`, `whole_hotel?`, `meeting_room?`, `people?`, `max_rate_eur?`, `quiet_only?`, `max_keys?`, `limit?` | Find European boutique hotels by city, for a team offsite or retreat (`meeting_room` with `people`: hotels whose own website says a group can meet there, with bedrooms and seats), by wheelchair or step-free access read strictly from each hotel's own website (verbatim quotes, stated entrance/lift/doors/bathroom points, and what to ask before paying), by quiet evening quarters, or near a venue, sight or station. Room counts are on record for only a few hotels, so `max_keys` finds only those. With a budget, the answer adds a page that opens a booking site's rooms up to that price. With direct `https://boutiqo.co/stays/{slug}` links. |
+| `search_european_boutique_hotels` | `readOnlyHint: true`, `openWorldHint: false` | `city?`, `cities?`, `near?`, `must_have?`, `view_of?`, `people?`, `quiet_only?`, `independent_only?`, `max_rate_eur?`, `max_keys?`, `checkin?`, `checkout?`, `adults?`, `limit?` | Hotels by what their own websites say, by city, over several cities (a whole country or region), by quiet quarter, or near a venue, sight or station. Each comes with its own words, where they were read, and its `https://boutiqo.co/stays/{slug}` page. With a budget, the answer adds a page that opens a booking site's rooms up to that price. Room counts are on record for only a few hotels, so `max_keys` finds only those. |
 | `get_winter_new_year_boutique_index` | `readOnlyHint: true`, `openWorldHint: false` | `cluster?` (`all`, `festive-nye`, `alpine-ski-rail`, `january-value`, `nordic-sauna`, `winter-sun`) | European winter and New Year hotel picks across 30 cities, without prices. |
-| `get_hotel_live_rates` | `readOnlyHint: true`, `openWorldHint: true` | `slug` (required), `checkin?`, `checkout?`, `adults?` | Hotel details and a booking link for the selected dates and guests. Only production quotes qualify as availability. An empty result means no quote could be confirmed. |
+| `get_hotel_live_rates` | `readOnlyHint: true`, `openWorldHint: true` | `slug` (required), `checkin?`, `checkout?`, `adults?` | One hotel's details, everything its website says that guests ask about, and a booking link for the selected dates and guests. Only production quotes qualify as availability. An empty result means no quote could be confirmed. |
 | `compare_european_cities` | `readOnlyHint: true`, `openWorldHint: false` | `city_a` (required), `city_b` (required) | Side-by-side comparison of two European cities: hotel counts, quietest quarter, primary airport transfer times, and best travel months. |
 
 ## Correction, 22 December 2026
