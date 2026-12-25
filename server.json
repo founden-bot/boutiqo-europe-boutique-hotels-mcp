@@ -1,13 +1,13 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "co.boutiqo/europe-boutique-hotels",
-  "description": "Find boutique hotels in 60 European cities by quiet quarter or near a place, and compare cities.",
+  "description": "Find small hotels in 60 European cities by what each says itself: dogs, hot tub, parking, stairs.",
   "title": "Boutiqo European Boutique Hotels",
   "repository": {
     "url": "https://github.com/founden-bot/boutiqo-europe-boutique-hotels-mcp",
     "source": "github"
   },
-  "version": "1.1.2",
+  "version": "1.2.0",
   "websiteUrl": "https://boutiqo.co/ai-assistants",
   "remotes": [
     {
