@@ -26,4 +26,4 @@ Add the following entry to your MCP settings (`cline_mcp_settings.json` or `mcp.
 
 ## Verification
 
-After saving the configuration, verify connectivity by calling `list_european_cities` with `{ "month": "january" }` or `search_european_boutique_hotels` with `{ "city": "vienna", "max_rate_eur": 300, "quiet_only": true }`.
+After saving the configuration, verify connectivity by calling `list_european_cities` with `{ "month": "january" }` or `search_european_boutique_hotels` with `{ "city": "vienna", "must_have": ["dogs", "parking"] }`.
