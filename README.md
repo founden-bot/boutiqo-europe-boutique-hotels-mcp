@@ -84,3 +84,11 @@ curl -s -X POST https://boutiqo.co/api/mcp \
 - Privacy Policy: https://boutiqo.co/legal/privacy
 - Terms of Service: https://boutiqo.co/legal/terms
 - Support: hello@boutiqo.co
+
+
+## Valentine's Weekend 2027 (Feb 12 to 15, 2027) & 5-Language European Editions
+
+- **Valentine's 2027 Citation API (JSON / CSV / Markdown):** `GET https://boutiqo.co/api/atlas/valentines-2027?format=json|csv|markdown&city=&tub=1&checked=1`
+- **Interactive 5-Language Planners:** [English](https://boutiqo.co/valentines-2027) | [Deutsch](https://boutiqo.co/de/valentinstag-2027) | [Français](https://boutiqo.co/fr/saint-valentin-2027) | [Nederlands](https://boutiqo.co/nl/valentijnsdag-2027) | [Español](https://boutiqo.co/es/san-valentin-2027)
+- **Spanish 60-City Edition:** https://boutiqo.co/es
+- **10 Visual Shortlists (6 January + 4 Valentine's 2027) & Media RSS:** https://boutiqo.co/shortlists and https://boutiqo.co/feeds/shortlists.xml
