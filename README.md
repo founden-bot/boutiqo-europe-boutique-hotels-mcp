@@ -93,3 +93,10 @@ curl -s -X POST https://boutiqo.co/api/mcp \
 - **Interactive 5-Language Planners:** [English](https://boutiqo.co/valentines-2027) | [Deutsch](https://boutiqo.co/de/valentinstag-2027) | [Français](https://boutiqo.co/fr/saint-valentin-2027) | [Nederlands](https://boutiqo.co/nl/valentijnsdag-2027) | [Español](https://boutiqo.co/es/san-valentin-2027)
 - **Spanish 60-City Edition:** https://boutiqo.co/es
 - **10 Visual Shortlists (6 January + 4 Valentine's 2027) & Media RSS:** https://boutiqo.co/shortlists and https://boutiqo.co/feeds/shortlists.xml
+
+## Live 2027 European Hotel Benchmarks & Event Availability (Updated Dec 26, 2026)
+
+- **European Hotel Weekend Extra-Cost Map (25 cities + 42-city CSV):** Median 2-night parking + breakfast costs from EUR 264 in Copenhagen to EUR 100 in Budapest ([Interactive map](https://boutiqo.co/hotel-weekend-costs) | [CSV](https://boutiqo.co/hotel-weekend-costs/data.csv))
+- **Six Nations 2027 (all 15 match weekends):** Cardiff down to 23 hotels for Wales v England and 27 for Wales v Ireland; Dublin down to 96 for Ireland v France on St Patrick's Festival weekend ([Full 15-match table](https://boutiqo.co/blog/six-nations-2027-hotels-every-match-weekend))
+- **2027 Total Solar Eclipse in Spain (Aug 2):** 26 towns on the path of totality ([Totality & room table](https://boutiqo.co/events/solar-eclipse-2027-spain))
+- **Ryder Cup 2027 Adare & The Open 2027 St Andrews:** Only 9 hotels left across both ([Ryder Cup 20 towns](https://boutiqo.co/blog/ryder-cup-2027-adare-where-to-stay) | [The Open 22 towns](https://boutiqo.co/blog/the-open-2027-st-andrews-where-to-stay))
