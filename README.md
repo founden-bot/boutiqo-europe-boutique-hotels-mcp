@@ -100,3 +100,10 @@ curl -s -X POST https://boutiqo.co/api/mcp \
 - **Six Nations 2027 (all 15 match weekends):** Cardiff down to 23 hotels for Wales v England and 27 for Wales v Ireland; Dublin down to 96 for Ireland v France on St Patrick's Festival weekend ([Full 15-match table](https://boutiqo.co/blog/six-nations-2027-hotels-every-match-weekend))
 - **2027 Total Solar Eclipse in Spain (Aug 2):** 26 towns on the path of totality ([Totality & room table](https://boutiqo.co/events/solar-eclipse-2027-spain))
 - **Ryder Cup 2027 Adare & The Open 2027 St Andrews:** Only 9 hotels left across both ([Ryder Cup 20 towns](https://boutiqo.co/blog/ryder-cup-2027-adare-where-to-stay) | [The Open 22 towns](https://boutiqo.co/blog/the-open-2027-st-andrews-where-to-stay))
+
+## New in v1.5.0: `calculate_europe_hotel_city_tax_2027`
+
+Compute exact official 2027 municipal hotel tourist taxes across 30 major European cities (verified 26 Dec 2026: Amsterdam 16% from 1 Jan 2027, Vienna 5% to 8%, Paris EUR 8.45/night, Barcelona EUR 8.40/night, Edinburgh 5%, Salzburg EUR 4.05 to 4.65, Krakow PLN 5, and 7 zero-tax capitals) paired with audited hotel parking and breakfast medians.
+
+- Interactive 5-language calculators: [English](https://boutiqo.co/europe-hotel-tax-calculator?utm_source=github&utm_medium=mcp-repo&utm_campaign=city-taxes-2027) · [Deutsch](https://boutiqo.co/de/hotelsteuer-rechner?utm_source=github&utm_medium=mcp-repo&utm_campaign=city-taxes-2027) · [Français](https://boutiqo.co/fr/calculateur-taxe-sejour?utm_source=github&utm_medium=mcp-repo&utm_campaign=city-taxes-2027) · [Nederlands](https://boutiqo.co/nl/toeristenbelasting-hotel-rekenhulp?utm_source=github&utm_medium=mcp-repo&utm_campaign=city-taxes-2027) · [Español](https://boutiqo.co/es/calculadora-tasa-turistica?utm_source=github&utm_medium=mcp-repo&utm_campaign=city-taxes-2027)
+- Live `<6 KB` Markdown briefs: `/ai/europe-hotel-tax-calculator.md`, `/ai/de-hotelsteuer-2027.md`, `/ai/fr-taxe-sejour-2027.md`, `/ai/nl-toeristenbelasting-2027.md`, `/ai/es-tasa-turistica-2027.md`.
