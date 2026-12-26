@@ -36,6 +36,7 @@ In clients that show [MCP Apps](https://modelcontextprotocol.io/extensions/apps/
 - **Open data (CSV):** [wheelchair access, 2,380 hotels](https://github.com/founden-bot/wheelchair-accessible-small-hotels-europe), [hotels to book whole](https://github.com/founden-bot/small-hotels-you-can-book-whole-europe), [hotels with a meeting room](https://github.com/founden-bot/small-hotels-with-a-meeting-room-europe), [dogs by city](./datasets/dog-friendly-cities.csv), [rooms for five by city](./datasets/family-of-five-cities.csv)
 - **Open CSV/JSON Dataset:** https://github.com/founden-bot/european-boutique-winter-atlas-2027
 - **2027 European City-Break & Wellness Citation Table (165 curated stays across 33 cities, 125 with website-verified private sauna/hot tub or pool traits):** [CSV](https://github.com/founden-bot/european-boutique-winter-atlas-2027/blob/main/data/europe-2027-city-break-boutique-hotels.csv) | [JSON](https://github.com/founden-bot/european-boutique-winter-atlas-2027/blob/main/data/europe-2027-city-break-boutique-hotels.json) | [Interactive Finder](https://boutiqo.co/finder)
+- Parking, breakfast, dogs, lifts and more for 2,036 small hotels, by city and as CSV: https://founden-bot.github.io/small-hotels-europe-open-data/
 
 ## Quick Connect (Claude, ChatGPT, Cursor, Cline, Windsurf)
 
