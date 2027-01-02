@@ -135,3 +135,8 @@ Every flagship page below also returns a concise `<6 KB` Markdown brief when fet
 - **Global A2A Agent Registry:** https://www.a2a-registry.org/agent/co.boutiqo.boutiqo (`/.well-known/agent-card.json`)
 - **IP402 Agent Registry:** `agt_f1518af1-270e-449c-bf1e-747b85873ce9` (`https://registry.ip402.xyz/mcp`)
 - **MCP Directory & Product Launch:** Submitted on `mcp.directory` | Live product page at https://www.uneed.best/tool/boutiqo
+
+## Valentine's Weekend 2027 (Feb 12-15) Worked Comparison Itineraries
+- 32 verified open European boutique hotels across Paris, Venice, Amsterdam, Vienna, Rome, Florence, Bruges, and Barcelona with official 2027 municipal tourist tax calculations and direct Boutiqo live rate comparisons (zero unpaid exits):
+  - Markdown Atlas: https://github.com/founden-bot/european-boutique-winter-atlas-2027/blob/main/VALENTINES-2027-WORKED-ITINERARIES.md
+  - Live HTML: [EN](https://founden-bot.github.io/small-hotels-europe-open-data/valentines-2027-worked-itineraries.html) | [DE](https://founden-bot.github.io/small-hotels-europe-open-data/de-valentinstag-2027-itineraries.html) | [FR](https://founden-bot.github.io/small-hotels-europe-open-data/fr-saint-valentin-2027-itineraries.html) | [NL](https://founden-bot.github.io/small-hotels-europe-open-data/nl-valentijnsdag-2027-itineraries.html)
