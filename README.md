@@ -127,3 +127,11 @@ Every flagship page below also returns a concise `<6 KB` Markdown brief when fet
 - **Southern Europe Winter Sun 2027 (17 Cities):** [Pools & Balconies Collection](https://boutiqo.co/collections/winter-sun-heated-pool-balcony-hotels-europe?utm_source=github&utm_medium=mcp_readme&utm_campaign=q1_2027_stays) | [17-City Table](https://boutiqo.co/winter-sun-2027?utm_source=github&utm_medium=mcp_readme&utm_campaign=q1_2027_stays)
 - **European Rail Overnight Planners:** [After-Midnight Late-Train Hotels](https://boutiqo.co/late-train-hotels?utm_source=github&utm_medium=mcp_readme&utm_campaign=q1_2027_stays) | [Split-Hub Overnight Connections](https://boutiqo.co/overnight-connections?utm_source=github&utm_medium=mcp_readme&utm_campaign=q1_2027_stays) | [Early Eurostar Hotels](https://boutiqo.co/early-eurostar-hotels?utm_source=github&utm_medium=mcp_readme&utm_campaign=q1_2027_stays)
 - **Discovery Manifests:** `https://boutiqo.co/llms.txt` (30 KB), `https://boutiqo.co/.well-known/ai-catalog.json`, `https://boutiqo.co/.well-known/mcp.json`, `https://boutiqo.co/.well-known/agent-card.json`, `https://boutiqo.co/openapi.json`.
+
+## Verified AI-Assistant & Agent Registries (Jan 2027)
+
+- **Official MCP Registry:** `co.boutiqo/europe-boutique-hotels` (https://registry.modelcontextprotocol.io/v0/servers?search=boutiqo)
+- **Glama Verified MCP Connector:** https://glama.ai/mcp/connectors/co.boutiqo/europe-boutique-hotels
+- **Global A2A Agent Registry:** https://www.a2a-registry.org/agent/co.boutiqo.boutiqo (`/.well-known/agent-card.json`)
+- **IP402 Agent Registry:** `agt_f1518af1-270e-449c-bf1e-747b85873ce9` (`https://registry.ip402.xyz/mcp`)
+- **MCP Directory & Product Launch:** Submitted on `mcp.directory` | Live product page at https://www.uneed.best/tool/boutiqo
